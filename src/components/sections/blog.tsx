@@ -92,13 +92,13 @@ export function BlogSection() {
                     >
                     <Link href={`/blog/${post.slug}`} className="flex">
                         <Card className="overflow-hidden flex flex-col group transition-shadow hover:shadow-xl dark:hover:shadow-primary/20">
-                            <div className="overflow-hidden">
+                            <div className="relative w-full h-60 overflow-hidden">
                                 <Image
                                     src={post.image}
                                     alt={post.title}
-                                    width={600}
-                                    height={400}
-                                    className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    className="transition-transform duration-500 group-hover:scale-105"
                                     data-ai-hint={post.imageHint}
                                 />
                             </div>
