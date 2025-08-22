@@ -17,7 +17,7 @@ const testimonials = [
     {
         name: "Jane Doe",
         title: "CEO, Tech Corp",
-        image: "https://placehold.co/100x100.png",
+        image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1887&auto=format&fit=crop",
         imageHint: "woman portrait",
         testimonial: "Working with Om was a fantastic experience. He is a true professional and delivered a product that exceeded our expectations. I would highly recommend him.",
         rating: 5,
@@ -25,7 +25,7 @@ const testimonials = [
     {
         name: "John Smith",
         title: "Marketing Director, Innovate LLC",
-        image: "https://placehold.co/100x100.png",
+        image: "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=2070&auto=format&fit=crop",
         imageHint: "man portrait",
         testimonial: "The new e-commerce platform is a game-changer for our business. Om's expertise in Next.js and Shopify was evident from day one. He is a talented developer.",
         rating: 5,
@@ -33,7 +33,7 @@ const testimonials = [
     {
         name: "Peter Jones",
         title: "Project Manager, Creative Solutions",
-        image: "https://placehold.co/100x100.png",
+        image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1887&auto=format&fit=crop",
         imageHint: "professional headshot",
         testimonial: "Om is a great communicator and collaborator. He was always responsive to our needs and delivered high-quality work on time. I look forward to working with him again.",
         rating: 5,
@@ -41,7 +41,7 @@ const testimonials = [
     {
         name: "Sarah Lee",
         title: "Founder, Design Studio",
-        image: "https://placehold.co/100x100.png",
+        image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1961&auto=format&fit=crop",
         imageHint: "woman smiling",
         testimonial: "Om's attention to detail and creative solutions were instrumental in the success of our project. A truly skilled and reliable developer.",
         rating: 5,

@@ -11,7 +11,7 @@ const projects = [
     {
         title: "E-commerce Platform",
         description: "A full-featured e-commerce site built with Next.js and Shopify integration, offering a seamless shopping experience.",
-        image: "https://placehold.co/600x400.png",
+        image: "https://images.unsplash.com/photo-1522204523234-8729aa6e3d54?q=80&w=2070&auto=format&fit=crop",
         tags: ["Next.js", "React", "Shopify", "PostgreSQL"],
         githubUrl: "https://github.com",
         liveUrl: "https://example.com",
@@ -20,7 +20,7 @@ const projects = [
     {
         title: "Project Management Tool",
         description: "A collaborative tool to help teams manage tasks and projects efficiently, featuring a real-time dashboard.",
-        image: "https://placehold.co/600x400.png",
+        image: "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop",
         tags: ["React", "Node.js", "Tailwind CSS"],
         githubUrl: "https://github.com",
         liveUrl: "https://example.com",
@@ -29,7 +29,7 @@ const projects = [
     {
         title: "Developer Portfolio CMS",
         description: "A custom CMS for developers to easily manage and showcase their projects and skills.",
-        image: "https://placehold.co/600x400.png",
+        image: "https://images.unsplash.com/photo-1587620962725-abab7fe55159?q=80&w=1931&auto=format&fit=crop",
         tags: ["Next.js", "GraphQL", "PostgreSQL"],
         githubUrl: "https://github.com",
         liveUrl: "https://example.com",

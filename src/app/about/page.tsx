@@ -10,7 +10,7 @@ export default function AboutPage() {
       <Section id="about-hero" className="text-center animation-fade-in">
         <div className="flex flex-col gap-6 items-center">
             <Avatar className="w-40 h-40 border-4 border-primary/20 shadow-lg">
-                <AvatarImage src="https://placehold.co/400x400.png" alt="Om Parkash" data-ai-hint="professional portrait" />
+                <AvatarImage src="https://images.unsplash.com/photo-1579482126021-c29415de6eea?q=80&w=800&auto=format&fit=crop" alt="Om Parkash" data-ai-hint="professional portrait" />
                 <AvatarFallback>OP</AvatarFallback>
             </Avatar>
             <H1>
