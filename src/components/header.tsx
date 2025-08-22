@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { Code, Menu, LogOut } from "lucide-react"
+import { Code, Menu } from "lucide-react"
 
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
@@ -13,7 +13,6 @@ import {
 } from "@/components/ui/sheet"
 import { ThemeToggle } from "./theme-toggle"
 import React from "react"
-import { useAuth } from "@/contexts/auth-context"
 
 const navItems = [
   { label: "About", href: "#about" },
@@ -24,8 +23,6 @@ const navItems = [
 ]
 
 export function Header() {
-  const { user, logout } = useAuth();
-
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
@@ -48,12 +45,6 @@ export function Header() {
 
         <div className="flex items-center gap-4">
           <ThemeToggle />
-          {user && (
-            <Button variant="outline" size="icon" onClick={logout}>
-              <LogOut className="h-5 w-5" />
-              <span className="sr-only">Sign Out</span>
-            </Button>
-          )}
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">
