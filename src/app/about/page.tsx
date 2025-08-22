@@ -2,6 +2,7 @@ import { Section } from "@/components/section-wrapper";
 import { H1, H2, GradientText } from "@/components/headings";
 import { DevelopmentLifecycleSection } from "@/components/sections/lifecycle";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { StatsSection } from "@/components/sections/stats";
 
 export default function AboutPage() {
   return (
@@ -20,6 +21,7 @@ export default function AboutPage() {
             </p>
         </div>
       </Section>
+      <StatsSection />
       <DevelopmentLifecycleSection />
     </div>
   );
