@@ -60,7 +60,7 @@ export function TestimonialsSection() {
             >
                 <CarouselContent>
                     {testimonials.map((testimonial, index) => (
-                        <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                        <CarouselItem key={index} className="md:basis-1/2">
                              <div className="p-1 h-full">
                                 <Card className="flex flex-col h-full">
                                     <CardContent className="pt-6 flex-grow">
