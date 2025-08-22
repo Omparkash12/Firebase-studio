@@ -1,0 +1,139 @@
+
+"use client"
+
+import Image from "next/image";
+import Link from "next/link";
+import { motion } from "framer-motion";
+import { Section } from "@/components/section-wrapper";
+import { H2, GradientText } from "@/components/headings";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { ArrowUpRight } from "lucide-react";
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar";
+
+const posts = [
+    {
+        title: "The Rise of Server-Side Components",
+        description: "Exploring the benefits of Next.js 14 and how server-side components are changing the game for web development.",
+        image: "https://placehold.co/600x700.png",
+        imageHint: "server room",
+        category: "Next.js",
+        author: "Om Parkash",
+        authorImage: "https://placehold.co/100x100.png",
+        authorImageHint: "man portrait",
+        date: "July 26, 2024",
+    },
+    {
+        title: "Mastering State Management in React",
+        description: "A deep dive into advanced state management techniques using Zustand and Jotai for cleaner, more maintainable code.",
+        image: "https://placehold.co/600x450.png",
+        imageHint: "abstract code",
+        category: "React",
+        author: "Om Parkash",
+        authorImage: "https://placehold.co/100x100.png",
+        authorImageHint: "man portrait",
+        date: "July 18, 2024",
+
+    },
+    {
+        title: "Optimizing Your Shopify Store for Speed",
+        description: "Practical tips and tricks to boost your Shopify store's performance and improve conversion rates.",
+        image: "https://placehold.co/600x450.png",
+        imageHint: "online shopping",
+        category: "Shopify",
+        author: "Om Parkash",
+        authorImage: "https://placehold.co/100x100.png",
+        authorImageHint: "man portrait",
+        date: "July 10, 2024",
+    },
+    {
+        title: "Why PostgreSQL is the MVP of Databases",
+        description: "An overview of why PostgreSQL remains a top choice for developers building scalable and robust applications.",
+        image: "https://placehold.co/600x700.png",
+        imageHint: "database architecture",
+        category: "Databases",
+        author: "Om Parkash",
+        authorImage: "https://placehold.co/100x100.png",
+        authorImageHint: "man portrait",
+        date: "July 02, 2024",
+    },
+];
+
+const fadeInAnimationVariants = {
+    initial: {
+        opacity: 0,
+        y: 100,
+    },
+    animate: (index: number) => ({
+        opacity: 1,
+        y: 0,
+        transition: {
+            delay: 0.1 * index,
+        },
+    }),
+};
+
+export function BlogSection() {
+    return (
+        <Section id="blog">
+            <div className="flex flex-col items-start gap-4 mb-12">
+                <Badge>Our Blog</Badge>
+                <H2>
+                    Resources and insights <br/> from our <GradientText>expert team</GradientText>
+                </H2>
+                <p className="max-w-2xl text-muted-foreground">
+                    A selection of articles that demonstrate my skills in full stack development and creating impactful web solutions.
+                </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-8">
+                {posts.slice(0, 2).map((post, index) => (
+                    <motion.div
+                        key={post.title}
+                        variants={fadeInAnimationVariants}
+                        initial="initial"
+                        whileInView="animate"
+                        viewport={{ once: true }}
+                        custom={index}
+                        className="flex"
+                    >
+                    <Card className="overflow-hidden flex flex-col group transition-shadow hover:shadow-xl dark:hover:shadow-primary/20">
+                         <div className="overflow-hidden">
+                             <Image
+                                src={post.image}
+                                alt={post.title}
+                                width={600}
+                                height={400}
+                                className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                                data-ai-hint={post.imageHint}
+                            />
+                        </div>
+                        <CardHeader>
+                            <Badge variant="secondary" className="w-fit mb-2">{post.category}</Badge>
+                            <CardTitle className="font-headline text-2xl flex items-start justify-between">
+                                {post.title}
+                                <Link href="#" className="p-1 rounded-full hover:bg-muted -mt-2 -mr-2 transition-colors">
+                                    <ArrowUpRight />
+                                </Link>
+                            </CardTitle>
+                            <CardDescription>{post.description}</CardDescription>
+                        </CardHeader>
+                        <CardContent className="flex-grow" />
+                        <CardFooter className="flex items-center gap-4">
+                            <Avatar className="w-10 h-10 border">
+                                <AvatarImage src={post.authorImage} alt={post.author} data-ai-hint={post.authorImageHint}/>
+                                <AvatarFallback>{post.author.charAt(0)}</AvatarFallback>
+                            </Avatar>
+                            <div>
+                                <p className="font-semibold">{post.author}</p>
+                                <p className="text-sm text-muted-foreground">{post.date}</p>
+                            </div>
+                        </CardFooter>
+                    </Card>
+                    </motion.div>
+                ))}
+            </div>
+        </Section>
+    );
+}
