@@ -1,3 +1,5 @@
+"use client"
+import { motion } from "framer-motion";
 import { Section } from "@/components/section-wrapper";
 import { H2, GradientText } from "@/components/headings";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -26,6 +28,20 @@ const services = [
     },
 ]
 
+const fadeInAnimationVariants = {
+    initial: {
+        opacity: 0,
+        y: 100,
+    },
+    animate: (index: number) => ({
+        opacity: 1,
+        y: 0,
+        transition: {
+            delay: 0.05 * index,
+        },
+    }),
+};
+
 export function ServicesSection() {
     return (
         <Section id="services" className="bg-muted/50 dark:bg-card/50">
@@ -39,16 +55,27 @@ export function ServicesSection() {
             </div>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
-                {services.map((service) => (
-                    <Card key={service.title} className="text-center p-6 flex flex-col items-center gap-4 transition-transform hover:-translate-y-2 hover:shadow-xl dark:hover:shadow-primary/20">
-                        {service.icon}
-                        <CardHeader className="p-0">
-                            <CardTitle className="font-headline text-xl">{service.title}</CardTitle>
-                        </CardHeader>
-                        <CardContent className="p-0 text-muted-foreground">
-                            {service.description}
-                        </CardContent>
-                    </Card>
+                {services.map((service, index) => (
+                     <motion.div
+                        key={service.title}
+                        variants={fadeInAnimationVariants}
+                        initial="initial"
+                        whileInView="animate"
+                        viewport={{
+                            once: true,
+                        }}
+                        custom={index}
+                     >
+                        <Card className="text-center p-6 flex flex-col items-center gap-4 transition-transform hover:-translate-y-2 hover:shadow-xl dark:hover:shadow-primary/20 h-full">
+                            {service.icon}
+                            <CardHeader className="p-0">
+                                <CardTitle className="font-headline text-xl">{service.title}</CardTitle>
+                            </CardHeader>
+                            <CardContent className="p-0 text-muted-foreground flex-grow">
+                                {service.description}
+                            </CardContent>
+                        </Card>
+                    </motion.div>
                 ))}
             </div>
         </Section>

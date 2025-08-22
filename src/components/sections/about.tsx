@@ -1,3 +1,6 @@
+"use client"
+
+import { motion } from "framer-motion";
 import { Section } from "@/components/section-wrapper";
 import { H2, GradientText } from "@/components/headings";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -27,7 +30,13 @@ const skills = [
 export function AboutSection() {
     return (
         <Section id="about">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
+            <motion.div 
+                className="grid md:grid-cols-2 gap-12 items-center"
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5 }}
+                viewport={{ once: true }}
+            >
                 <div className="flex flex-col gap-4">
                     <H2>
                         About <GradientText>Me</GradientText>
@@ -47,7 +56,7 @@ export function AboutSection() {
                         </Card>
                     ))}
                 </div>
-            </div>
+            </motion.div>
         </Section>
     )
 }
