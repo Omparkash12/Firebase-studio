@@ -4,6 +4,7 @@ import { DevelopmentLifecycleSection } from "@/components/sections/lifecycle";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { StatsSection } from "@/components/sections/stats";
 
+
 export default function AboutPage() {
   return (
     <div className="flex flex-col gap-16 md:gap-24">
