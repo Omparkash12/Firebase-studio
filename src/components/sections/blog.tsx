@@ -47,17 +47,6 @@ const posts = [
         authorImageHint: "man portrait",
         date: "July 10, 2024",
     },
-    {
-        title: "Why PostgreSQL is the MVP of Databases",
-        description: "An overview of why PostgreSQL remains a top choice for developers building scalable and robust applications.",
-        image: "https://placehold.co/600x700.png",
-        imageHint: "database architecture",
-        category: "Databases",
-        author: "Om Parkash",
-        authorImage: "https://placehold.co/100x100.png",
-        authorImageHint: "man portrait",
-        date: "July 02, 2024",
-    },
 ];
 
 const fadeInAnimationVariants = {
@@ -87,8 +76,8 @@ export function BlogSection() {
                 </p>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-8">
-                {posts.slice(0, 2).map((post, index) => (
+            <div className="grid md:grid-cols-3 gap-8">
+                {posts.slice(0, 3).map((post, index) => (
                     <motion.div
                         key={post.title}
                         variants={fadeInAnimationVariants}

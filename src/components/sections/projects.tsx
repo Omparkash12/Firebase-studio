@@ -35,15 +35,6 @@ const projects = [
         liveUrl: "https://example.com",
         imageHint: "content management"
     },
-    {
-        title: "Custom Shopify Theme",
-        description: "A bespoke, performance-optimized Shopify theme designed for a high-volume fashion retailer.",
-        image: "https://placehold.co/600x400.png",
-        tags: ["Shopify", "Liquid", "JavaScript"],
-        githubUrl: "https://github.com",
-        liveUrl: "https://example.com",
-        imageHint: "fashion website"
-    }
 ];
 
 export function ProjectsSection() {
@@ -58,7 +49,7 @@ export function ProjectsSection() {
                 </p>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-8">
+            <div className="grid md:grid-cols-3 gap-8">
                 {projects.map((project) => (
                     <Card key={project.title} className="overflow-hidden flex flex-col group transition-shadow hover:shadow-xl dark:hover:shadow-primary/20">
                         <div className="overflow-hidden">
