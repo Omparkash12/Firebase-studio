@@ -15,7 +15,8 @@ import { ThemeToggle } from "./theme-toggle"
 import React from "react"
 
 const navItems = [
-  { label: "About", href: "#about" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
   { label: "Services", href: "#services" },
   { label: "Projects", href: "#projects" },
   { label: "Testimonials", href: "#testimonials" },
